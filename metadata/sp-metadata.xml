@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<md:EntityDescriptor xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata"
+                     xmlns:ds="http://www.w3.org/2000/09/xmldsig#"
+                     entityID="https://sp.example.com">
+  <md:SPSSODescriptor AuthnRequestsSigned="true" WantAssertionsSigned="true"
+                      protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol">
+    <md:KeyDescriptor use="signing">
+      <ds:KeyInfo><ds:X509Data><ds:X509Certificate>MIIDXjCCAkagAwIBAgIUfuutWySoYCp4h5DTOpMPzxe53TAwDQYJKoZIhvcNAQELBQAwYDELMAkGA1UEBhMCQkQxGDAWBgNVBAoMD0NTRTcyMiBTQU1MIExhYjE3MDUGA1UEAwwuaHR0cHM6Ly9zcC5leGFtcGxlLmNvbSBTQU1MIHNpZ25pbmcrZW5jcnlwdGlvbjAeFw0yNzAxMDIwNjU2NTNaFw0zNjEyMzAwNjU2NTNaMGAxCzAJBgNVBAYTAkJEMRgwFgYDVQQKDA9DU0U3MjIgU0FNTCBMYWIxNzA1BgNVBAMMLmh0dHBzOi8vc3AuZXhhbXBsZS5jb20gU0FNTCBzaWduaW5nK2VuY3J5cHRpb24wggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC9umvBSpLIUbyBcQGl06vefq5PL//uVgny/M1/ZDQSmqLBvsnI3OsnQcLZOVPY4FYDtArJePkYAN0eD2Gm1wnqZ5KUHJGNGkMzd7mT3TA7NRQLwNiAOPyDlneVLztjndxueG93H0oNIcuVWSzkhYMgbvCj3rvNTFy38B6nrNqrpDEn3zuh/LxavGCd8hvnF2YM65OXW/aOyaHT51pcz7Otmc+ZZ5cX/g5fD7YEBmyZ+EDCdOMYYuuWh5VxIEqaczNonb1Bgck9HykiMlb2lTz3FRjJAqq/dR5Ez7rEi6OKDXfaqEa5RQ3AjLo2aUPgIw3CdXb2yINmu+QTl0d0TGzlAgMBAAGjEDAOMAwGA1UdEwEB/wQCMAAwDQYJKoZIhvcNAQELBQADggEBAHOE7H3TI3ztEDuG6K+aPGPYCRmJH1X817B8eQ43ccYpWXWoAmiOsJQ0hMhevdmS5li4Oei2Vq3XomTX1PN44LNbVemOfqP6HSPiWfp1xaj2Mtin8Gp+E+ZoT70Mv4MQ82HeeLFPUbAwyMc9oJRkZITVSI/rZhQnMwAyhlGcEti4XyyenyNHIxnBjrTB3FXyakaegtKwV5z2+I45d82DES8GHXR5CGJGCilN9ti/r7aIhpOJStLS+bofUSDUI2Sx0XtGE4+bcCIrEroYEiS2+6RHbJADIHF7DywrMy++SR+2daSXR7TbTQ2F+ImPbG07Cqgoo313mOrApUsBclGzXQQ=</ds:X509Certificate></ds:X509Data></ds:KeyInfo>
+    </md:KeyDescriptor>
+    <md:KeyDescriptor use="encryption">
+      <ds:KeyInfo><ds:X509Data><ds:X509Certificate>MIIDXjCCAkagAwIBAgIUfuutWySoYCp4h5DTOpMPzxe53TAwDQYJKoZIhvcNAQELBQAwYDELMAkGA1UEBhMCQkQxGDAWBgNVBAoMD0NTRTcyMiBTQU1MIExhYjE3MDUGA1UEAwwuaHR0cHM6Ly9zcC5leGFtcGxlLmNvbSBTQU1MIHNpZ25pbmcrZW5jcnlwdGlvbjAeFw0yNzAxMDIwNjU2NTNaFw0zNjEyMzAwNjU2NTNaMGAxCzAJBgNVBAYTAkJEMRgwFgYDVQQKDA9DU0U3MjIgU0FNTCBMYWIxNzA1BgNVBAMMLmh0dHBzOi8vc3AuZXhhbXBsZS5jb20gU0FNTCBzaWduaW5nK2VuY3J5cHRpb24wggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC9umvBSpLIUbyBcQGl06vefq5PL//uVgny/M1/ZDQSmqLBvsnI3OsnQcLZOVPY4FYDtArJePkYAN0eD2Gm1wnqZ5KUHJGNGkMzd7mT3TA7NRQLwNiAOPyDlneVLztjndxueG93H0oNIcuVWSzkhYMgbvCj3rvNTFy38B6nrNqrpDEn3zuh/LxavGCd8hvnF2YM65OXW/aOyaHT51pcz7Otmc+ZZ5cX/g5fD7YEBmyZ+EDCdOMYYuuWh5VxIEqaczNonb1Bgck9HykiMlb2lTz3FRjJAqq/dR5Ez7rEi6OKDXfaqEa5RQ3AjLo2aUPgIw3CdXb2yINmu+QTl0d0TGzlAgMBAAGjEDAOMAwGA1UdEwEB/wQCMAAwDQYJKoZIhvcNAQELBQADggEBAHOE7H3TI3ztEDuG6K+aPGPYCRmJH1X817B8eQ43ccYpWXWoAmiOsJQ0hMhevdmS5li4Oei2Vq3XomTX1PN44LNbVemOfqP6HSPiWfp1xaj2Mtin8Gp+E+ZoT70Mv4MQ82HeeLFPUbAwyMc9oJRkZITVSI/rZhQnMwAyhlGcEti4XyyenyNHIxnBjrTB3FXyakaegtKwV5z2+I45d82DES8GHXR5CGJGCilN9ti/r7aIhpOJStLS+bofUSDUI2Sx0XtGE4+bcCIrEroYEiS2+6RHbJADIHF7DywrMy++SR+2daSXR7TbTQ2F+ImPbG07Cqgoo313mOrApUsBclGzXQQ=</ds:X509Certificate></ds:X509Data></ds:KeyInfo>
+    </md:KeyDescriptor>
+    <md:NameIDFormat>urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress</md:NameIDFormat>
+    <md:AssertionConsumerService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST"
+                                 Location="https://sp.example.com/acs" index="0" isDefault="true"/>
+  </md:SPSSODescriptor>
+</md:EntityDescriptor>

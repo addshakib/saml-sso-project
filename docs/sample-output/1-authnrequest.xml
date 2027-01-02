@@ -1,0 +1,15 @@
+<samlp:AuthnRequest
+  xmlns:samlp="urn:oasis:names:tc:SAML:2.0:protocol"
+  xmlns:saml="urn:oasis:names:tc:SAML:2.0:assertion"
+  ID="ONELOGIN_6295c9bcdfc690fc564161160b18f770320cb0a5"
+  Version="2.0"
+  IssueInstant="2026-12-26T18:28:37Z"
+  Destination="https://idp.example.com/sso/redirect"
+  ProtocolBinding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST"
+  AssertionConsumerServiceURL="https://sp.example.com/acs">
+    <saml:Issuer>https://sp.example.com</saml:Issuer>
+    <samlp:NameIDPolicy
+        Format="urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress"
+        AllowCreate="true" />
+
+</samlp:AuthnRequest>

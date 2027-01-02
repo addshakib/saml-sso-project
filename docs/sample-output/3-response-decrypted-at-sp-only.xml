@@ -1,0 +1,90 @@
+<ns0:Response xmlns:ns0="urn:oasis:names:tc:SAML:2.0:protocol" xmlns:ns1="urn:oasis:names:tc:SAML:2.0:assertion" xmlns:ns2="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="id-P0QhqzdBJOooubqyr" InResponseTo="ONELOGIN_6295c9bcdfc690fc564161160b18f770320cb0a5" Version="2.0" IssueInstant="2026-12-26T18:28:37Z" Destination="https://sp.example.com/acs">
+  <ns1:Issuer Format="urn:oasis:names:tc:SAML:2.0:nameid-format:entity">https://idp.example.com</ns1:Issuer>
+  <ns2:Signature Id="Signature1">
+    <ns2:SignedInfo>
+      <ns2:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/>
+      <ns2:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
+      <ns2:Reference URI="#id-P0QhqzdBJOooubqyr">
+        <ns2:Transforms>
+          <ns2:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+          <ns2:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/>
+        </ns2:Transforms>
+        <ns2:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+        <ns2:DigestValue>5YPS5cJpud6lebWugO6CE+FcgmH0Q4c5TkGfrK2Afb8=</ns2:DigestValue>
+      </ns2:Reference>
+    </ns2:SignedInfo>
+    <ns2:SignatureValue>V+DvvY6ewtLB2Vb5WsQsDd7Ytt/ISo6r4LJKe8tR78LEnAg1CvnovrgjQDO8JIIR
+hYVHHtdwPaSmxPIVxmlkScyct5Uhm+MGvRKjmZx8BXDZCzr4YusrDLKpSdzQju4r
+XB1WweVWFoevV/h2rLOrJW5jBd45LC/FjFjOJ9DFdFeaJlu7hPnVy5sTcJlNHkxJ
+XGTNoClbYRzwQl0anQYoM/FHTMHJsViOAlinJ2HpNUkbK8x3WDcvwWUY2+1jxqiU
+br+62r5ZycDvkxkWSLJ6/8qZV2+Bc2lbs2Tpjnik0IVCOuDuCsU0rYB0UYj5nqtz
+PLGaVYvbmmwyUMWw28AQNw==</ns2:SignatureValue>
+    <ns2:KeyInfo>
+      <ns2:X509Data>
+        <ns2:X509Certificate>MIIDYDCCAkigAwIBAgIUN5a0Y18IDJ/8lCQIuSvKJAky11swDQYJKoZIhvcNAQELBQAwYTELMAkGA1UEBhMCQkQxGDAWBgNVBAoMD0NTRTcyMiBTQU1MIExhYjE4MDYGA1UEAwwvaHR0cHM6Ly9pZHAuZXhhbXBsZS5jb20gU0FNTCBzaWduaW5nK2VuY3J5cHRpb24wHhcNMjYxMjI2MTgxNDQ4WhcNMzYxMjIzMTgxNDQ4WjBhMQswCQYDVQQGEwJCRDEYMBYGA1UECgwPQ1NFNzIyIFNBTUwgTGFiMTgwNgYDVQQDDC9odHRwczovL2lkcC5leGFtcGxlLmNvbSBTQU1MIHNpZ25pbmcrZW5jcnlwdGlvbjCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAK+kQ9xyoLRujGx3nm8H/5cnJcM1DimLHrISBd+r0JqljRVAYjV63/2Gzp8u2DdOEBFzLg2jzm9WCayz3dr0wx80oVN/l+auQZkQ1IKMyW14ll4vYfUWKOFS3WVE6sk0N0i8ifJztIuDWt6KO+wL7Lz3flQNEEFm8p96C9URW8yrpkdz3GJ/hRO5AQ06EWaIu/dfQwZuQxz+vAIt1dqAksMK3KRV+KdMj0cNMswOP3k8qr+T50SAiTN9JmItCHK7toceZqXbPRRrLdK7HQz3qEBgdX4tayFjUNJANvZh7NX1qxLair5OiN1yif9T4C4NG+DJyNuvgqJ8DE5GofxdQKkCAwEAAaMQMA4wDAYDVR0TAQH/BAIwADANBgkqhkiG9w0BAQsFAAOCAQEAqRjh21vH4h9wWIsTBHrNT7Cp35FFQpyWkGNGfxwdUOUdki6SCSBvl0KhH2jr2iaP6K91pdoIeKdkM5zwFXFFZSmLPcYQxx5UNEbzaGK8tMS1YaM/X/E7vJ8ibPi9bzcVPYeW2fkTJDzYwfTPC9rsLl5F2b3z/bQ9m8b3T6vWJwmB9e+FLDuAsD6YIm9QjsiyXIMWivlLTn9TUC3gGhONdrHttZpRM5qKS23NRKaPCCEWvN/bw6ll+Kx714G6mCUe3NKkncBwCA2xN7CwDWI6uOgqrDv5gFzX9Jkkxh9720wJRcTc/4RpWunWUEtkEd1QVl2CnwzcE3sB5FWUss03/A==</ns2:X509Certificate>
+      </ns2:X509Data>
+    </ns2:KeyInfo>
+  </ns2:Signature>
+  <ns0:Status>
+    <ns0:StatusCode Value="urn:oasis:names:tc:SAML:2.0:status:Success"/>
+  </ns0:Status>
+  <ns1:Assertion Version="2.0" ID="id-rzg6c3mmoVSoTl1yL" IssueInstant="2026-12-26T18:28:37Z">
+    <ns1:Issuer Format="urn:oasis:names:tc:SAML:2.0:nameid-format:entity">https://idp.example.com</ns1:Issuer>
+    <ns2:Signature Id="Signature2">
+      <ns2:SignedInfo>
+        <ns2:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/>
+        <ns2:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
+        <ns2:Reference URI="#id-rzg6c3mmoVSoTl1yL">
+          <ns2:Transforms>
+            <ns2:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+            <ns2:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/>
+          </ns2:Transforms>
+          <ns2:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+          <ns2:DigestValue>nAfXvQv9eRRGyAGCELh8Ub7XO0o8wpCZqv5phBwnkw8=</ns2:DigestValue>
+        </ns2:Reference>
+      </ns2:SignedInfo>
+      <ns2:SignatureValue>HZcYQydTrfcflB7h0yMejtl8YjtQ0Bw0OHktMsdtEzMNNoavBZIA0Z9cpime4yMY
+Rsf27k85eOr7rc/LMj66B9fhKD3ta7+2KRacgGaTB9XVLoBwHXeSwrJ02QKraPdN
+T/sCuhFU1ngcbSCuhbr27fN0U5Njhe0EbKkx4ZUqggvJUaGVSww8QEaafAU+Ux11
+CXMBnixl/L0tPHKLT3MtXu/PsPzhq2k+NtdkE6Kj4t9NkMPo7pCzI5v4CTiDOD7a
+s6vWi2p0x6PhYC33AlaXWLTlc64NmpMFm88wA5FK1cU+/ulp3g7m4IyyYgW63FEQ
+FfYtT1DbW2S/ok0yqdyUPg==</ns2:SignatureValue>
+      <ns2:KeyInfo>
+        <ns2:X509Data>
+          <ns2:X509Certificate>MIIDYDCCAkigAwIBAgIUN5a0Y18IDJ/8lCQIuSvKJAky11swDQYJKoZIhvcNAQELBQAwYTELMAkGA1UEBhMCQkQxGDAWBgNVBAoMD0NTRTcyMiBTQU1MIExhYjE4MDYGA1UEAwwvaHR0cHM6Ly9pZHAuZXhhbXBsZS5jb20gU0FNTCBzaWduaW5nK2VuY3J5cHRpb24wHhcNMjYxMjI2MTgxNDQ4WhcNMzYxMjIzMTgxNDQ4WjBhMQswCQYDVQQGEwJCRDEYMBYGA1UECgwPQ1NFNzIyIFNBTUwgTGFiMTgwNgYDVQQDDC9odHRwczovL2lkcC5leGFtcGxlLmNvbSBTQU1MIHNpZ25pbmcrZW5jcnlwdGlvbjCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAK+kQ9xyoLRujGx3nm8H/5cnJcM1DimLHrISBd+r0JqljRVAYjV63/2Gzp8u2DdOEBFzLg2jzm9WCayz3dr0wx80oVN/l+auQZkQ1IKMyW14ll4vYfUWKOFS3WVE6sk0N0i8ifJztIuDWt6KO+wL7Lz3flQNEEFm8p96C9URW8yrpkdz3GJ/hRO5AQ06EWaIu/dfQwZuQxz+vAIt1dqAksMK3KRV+KdMj0cNMswOP3k8qr+T50SAiTN9JmItCHK7toceZqXbPRRrLdK7HQz3qEBgdX4tayFjUNJANvZh7NX1qxLair5OiN1yif9T4C4NG+DJyNuvgqJ8DE5GofxdQKkCAwEAAaMQMA4wDAYDVR0TAQH/BAIwADANBgkqhkiG9w0BAQsFAAOCAQEAqRjh21vH4h9wWIsTBHrNT7Cp35FFQpyWkGNGfxwdUOUdki6SCSBvl0KhH2jr2iaP6K91pdoIeKdkM5zwFXFFZSmLPcYQxx5UNEbzaGK8tMS1YaM/X/E7vJ8ibPi9bzcVPYeW2fkTJDzYwfTPC9rsLl5F2b3z/bQ9m8b3T6vWJwmB9e+FLDuAsD6YIm9QjsiyXIMWivlLTn9TUC3gGhONdrHttZpRM5qKS23NRKaPCCEWvN/bw6ll+Kx714G6mCUe3NKkncBwCA2xN7CwDWI6uOgqrDv5gFzX9Jkkxh9720wJRcTc/4RpWunWUEtkEd1QVl2CnwzcE3sB5FWUss03/A==</ns2:X509Certificate>
+        </ns2:X509Data>
+      </ns2:KeyInfo>
+    </ns2:Signature>
+    <ns1:Subject>
+      <ns1:NameID SPNameQualifier="https://sp.example.com" Format="urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress">alice@example.com</ns1:NameID>
+      <ns1:SubjectConfirmation Method="urn:oasis:names:tc:SAML:2.0:cm:bearer">
+        <ns1:SubjectConfirmationData NotOnOrAfter="2026-12-26T18:33:37Z" Recipient="https://sp.example.com/acs" InResponseTo="ONELOGIN_6295c9bcdfc690fc564161160b18f770320cb0a5"/>
+      </ns1:SubjectConfirmation>
+    </ns1:Subject>
+    <ns1:Conditions NotBefore="2026-12-26T18:28:37Z" NotOnOrAfter="2026-12-26T18:33:37Z">
+      <ns1:AudienceRestriction>
+        <ns1:Audience>https://sp.example.com</ns1:Audience>
+      </ns1:AudienceRestriction>
+    </ns1:Conditions>
+    <ns1:AuthnStatement AuthnInstant="2026-12-26T18:28:37Z" SessionIndex="id-pmxFefCpomO7Bz1LJ">
+      <ns1:AuthnContext>
+        <ns1:AuthnContextClassRef>urn:oasis:names:tc:SAML:2.0:ac:classes:Password</ns1:AuthnContextClassRef>
+        <ns1:AuthenticatingAuthority>https://idp.example.com</ns1:AuthenticatingAuthority>
+      </ns1:AuthnContext>
+    </ns1:AuthnStatement>
+    <ns1:AttributeStatement>
+      <ns1:Attribute Name="urn:oid:0.9.2342.19200300.100.1.1" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:uri" FriendlyName="uid">
+        <ns1:AttributeValue xmlns:xs="http://www.w3.org/2001/XMLSchema" xsi:type="xs:string">alice</ns1:AttributeValue>
+      </ns1:Attribute>
+      <ns1:Attribute Name="urn:oid:0.9.2342.19200300.100.1.3" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:uri" FriendlyName="mail">
+        <ns1:AttributeValue xmlns:xs="http://www.w3.org/2001/XMLSchema" xsi:type="xs:string">alice@example.com</ns1:AttributeValue>
+      </ns1:Attribute>
+      <ns1:Attribute Name="urn:oid:2.16.840.1.113730.3.1.241" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:uri" FriendlyName="displayName">
+        <ns1:AttributeValue xmlns:xs="http://www.w3.org/2001/XMLSchema" xsi:type="xs:string">Alice Rahman</ns1:AttributeValue>
+      </ns1:Attribute>
+      <ns1:Attribute Name="role" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:uri">
+        <ns1:AttributeValue xmlns:xs="http://www.w3.org/2001/XMLSchema" xsi:type="xs:string">student</ns1:AttributeValue>
+      </ns1:Attribute>
+    </ns1:AttributeStatement>
+  </ns1:Assertion>
+</ns0:Response>

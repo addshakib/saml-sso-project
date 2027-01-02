@@ -1,0 +1,6 @@
+# private keys never go to Git (certificates + metadata are public and MAY be committed)
+*.key
+__pycache__/
+*.pyc
+.venv/
+captured/

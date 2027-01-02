@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<md:EntityDescriptor xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata"
+                     xmlns:ds="http://www.w3.org/2000/09/xmldsig#"
+                     entityID="https://idp.example.com">
+  <md:IDPSSODescriptor WantAuthnRequestsSigned="true"
+                       protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol">
+    <md:KeyDescriptor use="signing">
+      <ds:KeyInfo><ds:X509Data><ds:X509Certificate>MIIDYDCCAkigAwIBAgIUN5a0Y18IDJ/8lCQIuSvKJAky11swDQYJKoZIhvcNAQELBQAwYTELMAkGA1UEBhMCQkQxGDAWBgNVBAoMD0NTRTcyMiBTQU1MIExhYjE4MDYGA1UEAwwvaHR0cHM6Ly9pZHAuZXhhbXBsZS5jb20gU0FNTCBzaWduaW5nK2VuY3J5cHRpb24wHhcNMjYxMjI2MTgxNDQ4WhcNMzYxMjIzMTgxNDQ4WjBhMQswCQYDVQQGEwJCRDEYMBYGA1UECgwPQ1NFNzIyIFNBTUwgTGFiMTgwNgYDVQQDDC9odHRwczovL2lkcC5leGFtcGxlLmNvbSBTQU1MIHNpZ25pbmcrZW5jcnlwdGlvbjCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAK+kQ9xyoLRujGx3nm8H/5cnJcM1DimLHrISBd+r0JqljRVAYjV63/2Gzp8u2DdOEBFzLg2jzm9WCayz3dr0wx80oVN/l+auQZkQ1IKMyW14ll4vYfUWKOFS3WVE6sk0N0i8ifJztIuDWt6KO+wL7Lz3flQNEEFm8p96C9URW8yrpkdz3GJ/hRO5AQ06EWaIu/dfQwZuQxz+vAIt1dqAksMK3KRV+KdMj0cNMswOP3k8qr+T50SAiTN9JmItCHK7toceZqXbPRRrLdK7HQz3qEBgdX4tayFjUNJANvZh7NX1qxLair5OiN1yif9T4C4NG+DJyNuvgqJ8DE5GofxdQKkCAwEAAaMQMA4wDAYDVR0TAQH/BAIwADANBgkqhkiG9w0BAQsFAAOCAQEAqRjh21vH4h9wWIsTBHrNT7Cp35FFQpyWkGNGfxwdUOUdki6SCSBvl0KhH2jr2iaP6K91pdoIeKdkM5zwFXFFZSmLPcYQxx5UNEbzaGK8tMS1YaM/X/E7vJ8ibPi9bzcVPYeW2fkTJDzYwfTPC9rsLl5F2b3z/bQ9m8b3T6vWJwmB9e+FLDuAsD6YIm9QjsiyXIMWivlLTn9TUC3gGhONdrHttZpRM5qKS23NRKaPCCEWvN/bw6ll+Kx714G6mCUe3NKkncBwCA2xN7CwDWI6uOgqrDv5gFzX9Jkkxh9720wJRcTc/4RpWunWUEtkEd1QVl2CnwzcE3sB5FWUss03/A==</ds:X509Certificate></ds:X509Data></ds:KeyInfo>
+    </md:KeyDescriptor>
+    <md:NameIDFormat>urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress</md:NameIDFormat>
+    <md:SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect"
+                            Location="https://idp.example.com/sso/redirect"/>
+    <md:SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST"
+                            Location="https://idp.example.com/sso/post"/>
+  </md:IDPSSODescriptor>
+</md:EntityDescriptor>

@@ -1,0 +1,63 @@
+# CSE722 Project 2 - SAML 2.0 federated SSO  (IdP + SP + TLS gateway)
+name: saml-sso
+
+services:
+  # One-shot helper: creates CA, TLS certs, SAML keys and metadata.   docker compose run --rm setup all
+  setup:
+    build: ./setup
+    profiles: ["setup"]
+    user: "${HOST_UID:-0}:${HOST_GID:-0}"     # Linux: export HOST_UID=$(id -u) HOST_GID=$(id -g)
+    volumes:
+      - ./certs:/work/certs
+      - ./metadata:/work/metadata
+
+  idp:
+    build: ./idp
+    environment:
+      IDP_BASE_URL: https://idp.example.com
+      IDP_ENTITY_ID: https://idp.example.com
+      FLASK_SECRET: change-me-idp-demo
+    volumes:                                    # only the IdP's own key + the two metadata files
+      - ./certs/saml/idp-saml.key:/run/keys/saml.key:ro
+      - ./certs/saml/idp-saml.crt:/run/keys/saml.crt:ro
+      - ./metadata/idp-metadata.xml:/run/metadata/idp-metadata.xml:ro
+      - ./metadata/sp-metadata.xml:/run/metadata/sp-metadata.xml:ro      # <- imported SP metadata
+    expose: ["8000"]                            # internal only, never published
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/healthz')"]
+      interval: 5s
+      retries: 10
+    restart: unless-stopped
+
+  sp:
+    build: ./sp
+    environment:
+      SP_BASE_URL: https://sp.example.com
+      SP_ENTITY_ID: https://sp.example.com
+      FLASK_SECRET: change-me-sp-demo
+    volumes:
+      - ./certs/saml/sp-saml.key:/run/keys/saml.key:ro
+      - ./certs/saml/sp-saml.crt:/run/keys/saml.crt:ro
+      - ./metadata/sp-metadata.xml:/run/metadata/sp-metadata.xml:ro
+      - ./metadata/idp-metadata.xml:/run/metadata/idp-metadata.xml:ro   # <- imported IdP metadata
+    expose: ["8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/healthz')"]
+      interval: 5s
+      retries: 10
+    restart: unless-stopped
+
+  # The ONLY published ports. Each host name has its own TLS certificate (TLS keys != SAML keys).
+  gateway:
+    image: nginx:1.27-alpine
+    ports: ["80:80", "443:443"]
+    volumes:
+      - ./gateway/default.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./certs/tls/idp.example.com.crt:/etc/nginx/certs/idp.example.com.crt:ro
+      - ./certs/tls/idp.example.com.key:/etc/nginx/certs/idp.example.com.key:ro
+      - ./certs/tls/sp.example.com.crt:/etc/nginx/certs/sp.example.com.crt:ro
+      - ./certs/tls/sp.example.com.key:/etc/nginx/certs/sp.example.com.key:ro
+    depends_on:
+      idp: {condition: service_healthy}
+      sp: {condition: service_healthy}
+    restart: unless-stopped

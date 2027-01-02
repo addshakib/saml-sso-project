@@ -1,0 +1,14 @@
+{
+  "alice": {
+    "password_hash": "pbkdf2:sha256:1000000$5d6dKRtRhGa6FC39$20f0f919732eca9a96d82c9f219747ed947f907f63d6da0eca5dd4b7dd887bf9",
+    "email": "alice@example.com",
+    "display_name": "Alice Rahman",
+    "role": "student"
+  },
+  "bob": {
+    "password_hash": "pbkdf2:sha256:1000000$SZnR1zSp4sgIq19y$f8de80e2541af2422bae7f65da6a5ca37023092a01c8827bf7fc0fc5fb9fb3b1",
+    "email": "bob@example.com",
+    "display_name": "Bob Karim",
+    "role": "teacher"
+  }
+}
